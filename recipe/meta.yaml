@@ -1,5 +1,5 @@
 {% set name = "floatcsep" %}
-{% set version = "0.6.0" %}
+{% set version = "0.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/floatcsep-{{ version }}.tar.gz
-  sha256: 17f01faf5839108580adc4c1fddbfbbff16a958ee2508e93dfd41b6946e7fc6c
+  sha256: b72809c3f2f2fb2d597bfd72dad98a2b6f206c5218a6ccbc539eb926ad7f9b32
 
 build:
   entry_points:
@@ -19,14 +19,14 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools >=52.0
+    - setuptools >=61
     - wheel
     - setuptools-scm
     - pip
   run:
     - python >={{ python_min }},<3.14
     - numpy
-    - pycsep
+    - pycsep >=0.8.2,<0.9
     - dateparser
     - docker-py
     - git
