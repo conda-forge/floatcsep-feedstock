@@ -24,7 +24,7 @@ requirements:
     - setuptools-scm
     - pip
   run:
-    - python >={{ python_min }},<=3.12
+    - python >={{ python_min }},<3.14
     - numpy
     - pycsep
     - dateparser
@@ -33,9 +33,9 @@ requirements:
     - gitpython
     - h5py
     - matplotlib-base
-    - panel
-    - pip
-    - pyshp
+    - packaging
+    - pandas
+    - psutil
     - pyyaml
     - requests
     - scipy
