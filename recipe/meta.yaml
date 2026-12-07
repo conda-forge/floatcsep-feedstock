@@ -1,5 +1,5 @@
 {% set name = "floatcsep" %}
-{% set version = "0.6.1" %}
+{% set version = "0.6.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/floatcsep-{{ version }}.tar.gz
-  sha256: b72809c3f2f2fb2d597bfd72dad98a2b6f206c5218a6ccbc539eb926ad7f9b32
+  sha256: 056b9e838339f87598b52a51d98f92ce7ff7e0ed298543f59bfd51466f4dd4f6
 
 build:
   entry_points:
